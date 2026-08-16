@@ -9,7 +9,7 @@ from apscheduler.schedulers.asyncio import AsyncIOScheduler
 
 models.Base.metadata.create_all(bind=engine)
 
-API_TOKEN = "8696519719:AAEio8jb5_4S8OxH5Oa-MZi7YOLPJmW7Kyw"
+API_TOKEN = " "
 # Мой ID чата (бот будет слать уведомления именно вам)
 # Мы заберем ваш ID автоматически при первом нажатии /start
 USER_CHAT_ID = None 
